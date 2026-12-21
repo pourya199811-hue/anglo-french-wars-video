@@ -1,11 +1,49 @@
-# Sources
+# منابع راستی‌آزمایی
 
-See the project documentation for the full source list. Primary references include:
-- Encyclopaedia Britannica: Hundred Years' War; Wars of the Roses; Battle of Crecy; Battle of Poitiers; Battle of Agincourt; Siege of Orleans; Battle of Castillon; War of the Spanish Succession; Seven Years' War; American Revolutionary War; French Revolutionary Wars; Battle of Trafalgar; Peninsular War; Battle of Waterloo; Entente Cordiale.
-- Jonathan Sumption, The Hundred Years War (Vols. I-IV).
-- David Carpenter, The Struggle for Mastery: Britain 1066-1284.
-- John Brewer, The Sinews of Power: War, Money and the English State, 1688-1783.
-- Geoffrey Wawro / Jeremy Black, A Military History of Britain.
-- Michael Duffy, Parameters of British Naval Power.
+همهٔ تاریخ‌ها و نام‌های کلیدی پیش از نوشتن فیلم‌نامه با منابع زیر (و دانش تاریخی عمومی) مقابله شد. برای بعضی پیمان‌ها، جزئیات از منابع تخصصی/آرشیوی نیز گرفته شد.
 
-Full detailed sources are maintained in the project repository's docs/sources.md.
+## منابع اصلی
+- Encyclopaedia Britannica — «Hundred Years’ War»: https://www.britannica.com/event/Hundred-Years-War
+- Encyclopaedia Britannica — «Treaty of Paris (1259)»: https://www.britannica.com/event/Treaty-of-Paris-1259
+  - تأیید: هنری سوم گاسکونی/گویِن را نگه می‌دارد و برای آن سوگند وفاداری می‌دهد؛ ادعای نرماندی، آنژو، مین، تورن و پواتو را رها می‌کند.
+- FranceArchives — «Le Traité de Paris» (۴ دسامبر ۱۲۵۹): https://francearchives.gouv.fr/fr/pages_histoire/40089
+- BnF — «Traité de Brétigny (1360)»: https://catalogue.bnf.fr/ark:/12148/cb14639590q
+  - ۸ مه ۱۳۶۰؛ ادوارد سوم از تاج فرانسه دست می‌کشد؛ آکیتن بزرگ‌تر با حاکمیت کامل؛ باج ژان دوم سه میلیون اِکوی طلا. آغاز دوبارهٔ جنگ در ۱۳۶۹.
+- Encyclopaedia Britannica — «Treaty of Brétigny»: https://www.britannica.com/event/Treaty-of-Bretigny
+- BnF — «Traité de Troyes (1420)»: https://catalogue.bnf.fr/ark:/12148/cb12438217z
+  - ۲۱ مه ۱۴۲۰؛ شارل ششم دوفن (شارل هفتم) را از جانشینی محروم و هنری پنجم را جانشین خود می‌کند؛ ازدواج با کاترین.
+- Encyclopaedia Britannica — «Treaty of Troyes»: https://www.britannica.com/topic/Treaty-of-Troyes
+- Encyclopaedia Britannica — «Treaties of Utrecht»: https://www.britannica.com/topic/treaties-of-Utrecht
+  - ۱۷۱۳؛ فرانسه نیوفاندلند، آکادیا (نوا اسکوشیا)، خلیج هادسون و سنت کیتس را به بریتانیا می‌دهد؛ اسپانیا جبل‌طارق و مینورکا را واگذار می‌کند.
+- Encyclopaedia Britannica — «Treaty of Paris (1763)»: https://www.britannica.com/event/Treaty-of-Paris-1763
+  - ۱۰ فوریه ۱۷۶۳؛ فرانسه کانادا و سرزمین‌های شرق می‌سی‌سی‌پی را واگذار می‌کند؛ مارتینیک و گوادلوب را نگه می‌دارد؛ حق ماهیگیری نیوفاندلند حفظ می‌شود.
+- The Canadian Encyclopedia — «Treaty of Paris 1763»: https://thecanadianencyclopedia.ca/en/article/treaty-of-paris-1763
+- Office of the Historian (U.S. Dept. of State) — «Treaty of Paris, 1763»: https://history.state.gov/milestones/1750-1775/treaty-of-paris
+- Encyclopaedia Britannica — «Entente Cordiale»: https://www.britannica.com/event/Entente-Cordiale
+  - ۸ آوریل ۱۹۰۴؛ مصر در دست بریتانیا، مراکش در دست فرانسه؛ مذاکره‌کنندگان لنسداون و پل کامبون.
+- Avalon Project (Yale Law School) — متن «Entente Cordiale», 8 April 1904: https://avalon.law.yale.edu/20th_century/entecord.asp
+- Heritage Newfoundland and Labrador — «The Entente Cordiale, 1904»: https://www.heritage.nf.ca/articles/exploration/entente-cordiale-1904.php
+
+## نکات تاریخی که در فیلم آمده و مبنای آن‌ها
+- ۱۰۶۶: نبرد هستینگز (۱۴ اکتبر) و تاج‌گذاری ویلیام اول (۲۵ دسامبر). دوک نرماندی به‌عنوان دست‌نشاندهٔ پادشاه فرانسه باقی ماند.
+- ۱۱۵۲: ازدواج هنری دوم با الینور آکیتن؛ ۱۱۵۴: جلوس هنری دوم.
+- ۱۲۰۴: فیلیپ دوم آگوست نرماندی را فتح کرد؛ ۱۲۱۴: بووین؛ ۱۲۵۹: پیمان پاریس.
+- ۱۳۲۸: مرگ شارل چهارم؛ ۱۳۳۷: مصادرهٔ گاسکونی و آغاز جنگ صدساله.
+- ۲۶ اوت ۱۳۴۶: کِرِسی؛ ۱۳۴۷: تسخیر کاله؛ ۱۹ سپتامبر ۱۳۵۶: پواتیه؛ ۱۳۶۰: برتینی.
+- ۲۵ اکتبر ۱۴۱۵: آژینکور؛ ۱۴۲۰: تروا؛ ۱۴۲۲: مرگ هنری پنجم و شارل ششم.
+- ۸ مه ۱۴۲۹: شکست محاصرهٔ اورلئان؛ ۱۷ ژوئیه ۱۴۲۹: تاج‌گذاری شارل هفتم در رنس؛ ۳۰ مه ۱۴۳۱: اعدام ژان دارک در روئین؛ ۱۴۳۵: کنگرهٔ آراس و آشتی بورگوندی با شارل هفتم.
+- ۱۷ ژوئیه ۱۴۵۳: کاستیون؛ ۱۴۵۳: پایان جنگ صدساله؛ کاله تا ۱۵۵۸ در دست انگلیس ماند.
+- جنگ‌های ایتالیا ۱۴۹۴–۱۵۵۹؛ دیدار میدان پارچهٔ زرین ۱۵۲۰؛ حمایت الیزابت اول از هوگونوها از ۱۵۶۲؛ جنگ نه‌ساله ۱۶۸۸–۱۶۹۷.
+- جنگ جانشینی اسپانیا ۱۷۰۱–۱۷۱۴؛ بلنهایم ۱۷۰۴، رامیلی ۱۷۰۶، اودنارد ۱۷۰۸ (و مالپلاکه ۱۷۰۹)؛ اوترخت ۱۷۱۳.
+- جنگ هفت‌ساله ۱۷۵۶–۱۷۶۳؛ پلاسی ۲۳ ژوئن ۱۷۵۷؛ کبک (دشت‌های آبراهام) ۱۳ سپتامبر ۱۷۵۹؛ کویبرون ۲۰ نوامبر ۱۷۵۹؛ پیمان پاریس ۱۰ فوریه ۱۷۶۳.
+- جنگ انقلابی آمریکا ۱۷۷۵–۱۷۸۳؛ اتحاد فرانسه با آمریکا ۱۷۷۸؛ یورک‌تاون اکتبر ۱۷۸۱؛ پیمان پاریس ۱۷۸۳.
+- انقلاب فرانسه ۱۷۸۹؛ جنگ فرانسه با بریتانیا از ۱۷۹۳؛ ایتالیا ۱۷۹۶–۹۷؛ لشکرکشی مصر ۱۷۹۸؛ نبرد نیل (ابوقیر) ۱ اوت ۱۷۹۸.
+- ترافالگار ۲۱ اکتبر ۱۸۰۵؛ نلسون کشته شد؛ برتری دریایی بریتانیا تثبیت شد.
+- جنگ شبه‌جزیره ۱۸۰۸–۱۸۱۴؛ ولینگتون؛ عقب‌نشینی فرانسه از اسپانیا ۱۸۱۳–۱۴؛ حملهٔ روسیه ۱۸۱۲.
+- کناره‌گیری ناپلئون ۱۸۱۴؛ بازگشت صد روزه ۱۸۱۵؛ واترلو ۱۸ ژوئن ۱۸۱۵ با ورود پروس‌ها به فرماندهی بلوخر.
+- پیامدها: تقویت پارلمان و مالیات در انگلیس، محوریت نیروی دریایی، امپراتوری؛ در فرانسه ارتش حرفه‌ای، دولت متمرکز و هویت ملی (با نماد ژان دارک).
+- وفاق قلبی ۸ آوریل ۱۹۰۴؛ مصر/مراکش؛ آنتانت سه‌گانه ۱۹۰۷ و اتحاد در جنگ جهانی اول ۱۹۱۴.
+
+## داده‌های نقشه
+- Natural Earth (مالکیت عمومی): مرزهای کشورها (۱:۵۰m) و استان‌ها/مناطق (۱:۱۰m) — https://www.naturalearthdata.com/
+- مناطق تاریخی با تقریب از استان‌های امروزی ساخته شده‌اند و برای نمایش مفهومی‌اند، نه مرز حقوقی دقیق.
